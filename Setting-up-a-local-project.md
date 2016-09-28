@@ -1,0 +1,18 @@
+_Each local project can be set up and run independently from the whole project. Each of these local projects represent each solution for every task described in `README.md`._
+
+## Environment set up
+
+* C++11 standart
+* CMake (>2.6 v)
+* Env var "algorithms" for path to the whole project (used in some local projects for linking) 
+
+## Setting up a CMake Project
+
+Basic knowledge of cmake concepts required.
+
+For each folder there is a CMakeLists.txt file. To run each project follow these simple instructions:
+
+* Create a build/ folder inside the local project (near CMakeLists.txt).
+* Execute command: cmake ".."
+* Execute command: make
+* Previous step will create a binary file. Then just execute the binary file with ./name_of_file command
