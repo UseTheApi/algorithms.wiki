@@ -1,4 +1,4 @@
-_Each local project can be set up and run independently from the whole project. Each of these local projects represent each solution for every task described in `README.md`._
+_Each local project can be set up and run independently from the whole project. Each of these local projects represent one or more solutions for every task described in `README.md`._
 
 ## Environment set up
 
