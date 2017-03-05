@@ -8,7 +8,7 @@ _Each local project can be set up and run independently from the whole project. 
 
 ## Make target
 
-**make run** : this target will build and run executable file for each project. cd to a project folder (ex. [**trees/binary_heap**](https://github.com/UseTheApi/algorithms/tree/master/trees/binary_heap) ) and hit **make run**
+**make run** : this target will build and run executable file for each project. cd to a project folder (ex. [**trees/binary_heap**](https://github.com/UseTheApi/algorithms/tree/master/trees/binary_heap) ) and hit **make run**. The video below shows an example of how to do it:
 
 [![asciicast](https://asciinema.org/a/9r5sbk908obbevh81le72ln3k.png)](https://asciinema.org/a/9r5sbk908obbevh81le72ln3k)
 
