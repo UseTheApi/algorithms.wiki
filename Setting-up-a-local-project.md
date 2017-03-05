@@ -4,7 +4,11 @@ _Each local project can be set up and run independently from the whole project. 
 
 * C++11 standart
 * CMake (>2.6 v)
-* Env var "algorithms" for path to the whole project (used in some local projects for linking) 
+* Env var "algorithms" for path to the whole project (used in local projects for linking) 
+
+## Make target
+
+**make run** : this target will build and run executable file for each project. cd to a project folder (ex. [**trees/binary_heap**](trees/binary_heap) ) and hit **make run**
 
 ## Setting up a CMake Project
 
@@ -13,6 +17,6 @@ Basic knowledge of cmake concepts required.
 For each folder there is a CMakeLists.txt file. To run each project follow these simple instructions:
 
 * Create a build/ folder inside the local project (near CMakeLists.txt).
-* Execute command: cmake ".."
-* Execute command: make
-* Previous step will create a binary file. Then just execute the binary file with ./name_of_file command
+* Execute command: **cmake ".."**
+* Execute command: **make**
+* Previous step will create a binary file. Then just execute the binary file with **./name_of_file command**
