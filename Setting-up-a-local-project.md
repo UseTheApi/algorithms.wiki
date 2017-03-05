@@ -19,4 +19,4 @@ For each folder there is a CMakeLists.txt file. To run each project follow these
 * Create a build/ folder inside the local project (near CMakeLists.txt).
 * Execute command: **cmake ".."**
 * Execute command: **make**
-* Previous step will create a binary file. Then just execute the binary file with **./name_of_file command**
+* Previous step will create a binary file. Then just execute the binary file with **./name_of_file** command
