@@ -10,6 +10,8 @@ _Each local project can be set up and run independently from the whole project. 
 
 **make run** : this target will build and run executable file for each project. cd to a project folder (ex. [**trees/binary_heap**](https://github.com/UseTheApi/algorithms/tree/master/trees/binary_heap) ) and hit **make run**
 
+[![asciicast](https://asciinema.org/a/9r5sbk908obbevh81le72ln3k.png)](https://asciinema.org/a/9r5sbk908obbevh81le72ln3k | width=100)
+
 ## Setting up a CMake Project
 
 Basic knowledge of cmake concepts required.
